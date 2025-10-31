@@ -1,0 +1,11 @@
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\bin\Debug\XO-Game-Final.exe.config
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\bin\Debug\XO-Game-Final.exe
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\bin\Debug\XO-Game-Final.pdb
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO_Game_Final.csproj.AssemblyReference.cache
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO-Game-Final.exe.config
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO_Game_Final.XoGame.resources
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO_Game_Final.Properties.Resources.resources
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO_Game_Final.csproj.GenerateResource.cache
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO_Game_Final.csproj.CoreCompileInputs.cache
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO-Game-Final.exe
+S:\2    programmimg\v.002\sertifications\ProjectsForGethub\XO-Game\XO-Game-Final\obj\Debug\XO-Game-Final.pdb
